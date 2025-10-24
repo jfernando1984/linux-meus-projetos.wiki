@@ -56,6 +56,9 @@ Se tem algo que eu sinto falta no Linux, é de gerenciar Drives de Nuvem no expl
 # [Pasta Scrits](https://github.com/jfernando1984/linux-meus-projetos/tree/main/scripts)
 
 Para o pleno funcionamento dessa pasta, é necessário instalar o Flatpak, segue [instruções](https://flatpak.org/setup/Debian).
+Necessário efetuar o comando `chmod +x` para dar permissão de execução. O objetivo do script `atualizar-sistema.sh`, é pra quando fazer o login, que as atualizações sejam efetuadas. Basta incluir esse script na inicialização nas opções do seu ambiente gráfico.
+
+
 
  
 
