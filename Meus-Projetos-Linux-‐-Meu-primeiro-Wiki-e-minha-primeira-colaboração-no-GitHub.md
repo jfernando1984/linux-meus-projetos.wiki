@@ -1,6 +1,6 @@
 Resolvi deixar minha primeira colaboração aqui no GitHub!
 
-Esse repositório visa facilitar o meu dia a dia no uso do meu sistema Debian. Então aqui eu estarei documentando tudo que você precisa saber sobre ele, pra quem sabe usar o Linux de forma permanente.
+Esse repositório visa facilitar o meu dia a dia no uso do meu sistema Debian. Então aqui eu estarei documentando tudo que você precisa saber sobre ele.
 
 **[Pasta Debian](https://github.com/jfernando1984/linux-meus-projetos/tree/main/Debian)**
 
