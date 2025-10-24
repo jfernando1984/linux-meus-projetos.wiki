@@ -18,6 +18,12 @@ Essa pasta nada mais é que a minha conjunta com o Gemini, onde resolvi uns prob
 1. VirtualBox Linux com Secure Boot.pdf
 1. Winboat - Dependencias
 
+Pastas **[firewall](https://github.com/jfernando1984/linux-meus-projetos/tree/main/firewall)** e **[iptables](https://github.com/jfernando1984/linux-meus-projetos/tree/main/iptables)**
+
+Atenção! Use esse conteúdo com cautela. Você pode ficar até sem acesso a Internet se você não souber o que está fazendo. Se achar muito difícil, recomendo primeiro assistir algumas aulas de iptables! Nesse caso, use os pacotes `ufw` e `gufw` pra administrar um Firewall. 
+
+<!-- A pasta firewall contém o conteúdo para iniciar o serviço de um firewall iptables. Dê um `cd /etc/systemd/system`, e crie um arquivo service, por exemplo `sudo nano meufirewall-ipv4.service` e copie o conteúdo de `meufirewall-ipv4.txt`. Dê os comandos `sudo systemctl daemon-reload`, e depois o `sudo systemctl enable meufirewall-ipv4.service` para que o iptables inicie no boot com as regras aplicadas. Repita o processo para o ip6tables. -->
+
 
 
 
