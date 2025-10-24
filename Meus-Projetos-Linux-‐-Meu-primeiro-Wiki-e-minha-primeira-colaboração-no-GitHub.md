@@ -8,4 +8,22 @@ Após eu ter instalado o Debian 13, eu tive dificuldades em encontrar as fontes 
 
 `sudo apt update && sudo apt upgrade && sudo apt --fix-broken install`
 
+**[Pasta Troubleshooting](https://github.com/jfernando1984/linux-meus-projetos/tree/main/Troubleshooting)**
+
+Essa pasta nada mais é que a minha conjunta com o Gemini, onde resolvi uns problemas. Segue as tratativas resolvidas.
+
+1. Como desabilitar a virtualizacao KVM.pdf
+1. Resumo Solução Falha de Boot 
+1. Solução para Driver NVidia Linux com Secure Boot Ativado
+1. VirtualBox Linux com Secure Boot.pdf
+1. Winboat - Dependencias
+
+
+
+
+
+
+
+
+
 
