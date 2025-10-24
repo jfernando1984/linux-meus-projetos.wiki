@@ -47,8 +47,8 @@ A pasta firewall contém o conteúdo para iniciar o serviço de um firewall ipta
 
 Se tem algo que eu sinto falta no Linux, é de gerenciar Drives de Nuvem no explorador de arquivos. "- Ahhh, mas tem o Gnome Online!". Sim, tem! Mas eu considero esse serviço pouco prático em relação ao que é oferecido no Windows. Então no meu dia a dia eu uso no meu sistema, o RClone. Segue as instruções:
 
-1. Baixe no [site oficial](https://rclone.org/downloads/) seguindo as instruções. Recomendo configurar o Google Drive no RClone como `gdrive`, e o OneDrive como `odrive`.  
-1. Para configurar, siga as instruções contidas nos manuais. Edite os arquivos `.service` para o seu usuário corrente.
+1. Baixe no [site oficial](https://rclone.org/downloads/) seguindo as instruções.
+1. Para configurar, siga as instruções contidas nos manuais. Edite os arquivos `.service` para o seu usuário corrente. Recomendo configurar o Google Drive no RClone como `gdrive`, e o OneDrive como `odrive`.  
 1. Copie os arquivos para o diretório correto com `sudo cp google-drive.service onedrive.service /etc/systemd/system`.
 1. Recarregue o System-D e coloque os serviços para iniciar com `sudo systemctl daemon-reload && sudo systemctl enable google-drive.service && sudo systemctl onedrive.service`.
 1. Reinicie o Computador
