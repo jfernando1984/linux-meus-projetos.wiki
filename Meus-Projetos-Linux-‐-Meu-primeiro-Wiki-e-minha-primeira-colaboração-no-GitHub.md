@@ -22,7 +22,13 @@ Pastas **[firewall](https://github.com/jfernando1984/linux-meus-projetos/tree/ma
 
 Atenção! Use esse conteúdo com cautela. Você pode ficar até sem acesso a Internet se você não souber o que está fazendo. Se achar muito difícil, recomendo primeiro assistir algumas aulas de iptables! Nesse caso, use os pacotes `ufw` e `gufw` pra administrar um Firewall.
 
-<!-- Na pasta iptables estão as regras do meu firewall. Eu projetei ele pra iniciar em `/etc/iptables`. Então se o caminho não existir, então dê o comando `sudo mkdir -p /etc/iptables`. Copie o conteúdo dessa pasta  
+<!-- Na pasta iptables estão as regras do meu firewall. Eu projetei ele pra iniciar em `/etc/iptables`. Então se o caminho não existir, então dê o comando `sudo mkdir -p /etc/iptables`. Baixe o conteúdo da minha pasta, e dê um `sudo cp rules.v4 rules.v6 /etc/iptables` para copiar o conteúdo para `/etc/iptables`. Para maior segurança, deixe permissão de escrita e leitura apenas para root. Para isso, dê `cd /etc/iptables && sudo chmod 600 *`. O resultado deve ser igual a esse:
+
+`ls -l /etc/iptables
+total 8
+-rw------- 1 root root 3691 out  6 18:54 rules.v4
+-rw------- 1 root root 3000 set 22 19:53 rules.v6
+`  
 
 A pasta firewall contém o conteúdo para iniciar o serviço de um firewall iptables. Dê um `cd /etc/systemd/system`, e crie um arquivo service, por exemplo, `sudo nano meufirewall-ipv4.service`, e copie o conteúdo de `meufirewall-ipv4.txt`. Dê os comandos `sudo systemctl daemon-reload`, e depois o `sudo systemctl enable meufirewall-ipv4.service` para que o iptables inicie no boot com as regras aplicadas. Repita o processo para o ip6tables. -->
 
