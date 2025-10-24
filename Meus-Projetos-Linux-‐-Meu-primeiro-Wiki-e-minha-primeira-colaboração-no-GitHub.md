@@ -59,6 +59,34 @@ Para o pleno funcionamento dessa pasta, é necessário instalar o Flatpak, segue
 Necessário efetuar o comando `chmod +x` para dar permissão de execução. O objetivo do script `atualizar-sistema.sh`, é pra quando fazer o login, que as atualizações sejam efetuadas. Basta incluir esse script na inicialização nas opções do seu ambiente gráfico.
 
 
+<!-- 
+# H1
+## H2
+### H3
+[text](url)
+IMAGENS - ![alt](url)
+**BOLD**
+_ITÁLICO_
+`DESTACAR`
+
+1. Marcador 1
+1. Marcador 2
+1. Marcador 3
+1. MARCADOR 4
+1. MARCADOR 5
+1. MARCADOR 6
+
+* Marcador 1
+* Marcador 2
+* Marcador 3
+* MARCADOR 4
+* MARCADOR 5
+* MARCADOR 6
+
+
+ -->
+
+
 
  
 
