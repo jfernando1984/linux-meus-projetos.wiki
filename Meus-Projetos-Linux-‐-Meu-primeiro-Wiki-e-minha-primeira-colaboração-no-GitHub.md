@@ -39,8 +39,20 @@ Na pasta iptables estão as regras do meu firewall. Eu projetei ele pra iniciar 
 
   
 
-A pasta firewall contém o conteúdo para iniciar o serviço de um firewall iptables. Dê um `cd /etc/systemd/system`, e crie um arquivo service, por exemplo, `sudo nano meufirewall-ipv4.service`, e copie o conteúdo de `meufirewall-ipv4.txt`. Dê os comandos `sudo systemctl daemon-reload`, e depois o `sudo systemctl enable meufirewall-ipv4.service` para que o iptables inicie no boot com as regras aplicadas. Repita o processo para o ip6tables. Após alguma edição do `rules.v4` ou do `rules.v6`, é necessário reiniciar o serviço para que as regras tenham efeito imediatamente, `sudo systemctl restart meufirewall-ipv4.service` para o iptables, e `sudo systemctl restart meufirewall-ipv6.service` para o ip6tables.
+A pasta firewall contém o conteúdo para iniciar o serviço de um firewall iptables. Dê um `cd /etc/systemd/system`, e crie um arquivo service, por exemplo, `sudo nano meufirewall-ipv4.service`, e copie o conteúdo de `meufirewall-ipv4.txt`. Dê os comandos `sudo systemctl daemon-reload`, e depois o `sudo systemctl enable meufirewall-ipv4.service` para que o iptables inicie no boot com as regras aplicadas. Repita o processo para o ip6tables. Após alguma edição do `rules.v4` ou do `rules.v6`, é necessário reiniciar o serviço para que as regras tenham efeito imediatamente, `sudo systemctl restart meufirewall-ipv4.service` para o iptables, e `sudo systemctl restart meufirewall-ipv6.service` para o ip6tables. Reinicie o Computador.
 
+
+Gerenciando Drives de Nuvem com **[RClone](https://github.com/jfernando1984/linux-meus-projetos/tree/main/rclone)**
+
+Se tem algo que eu sinto falta no Linux, é de gerenciar Drives de Nuvem no explorador de arquivos. "- Ahhh, mas tem o Gnome Online!". Sim, tem! Mas eu considero esse serviço pouco prático em relação ao que é oferecido no Windows. Então no meu dia a dia eu uso no meu sistema, o RClone. Segue as instruções:
+
+1. Baixe no [site oficial](https://rclone.org/downloads/) seguindo as instruções. Recomendo configurar o Google Drive no RClone como `gdrive`, e o OneDrive como `odrive`.  
+1. Para configurar, siga as instruções contidas nos manuais. Edite os arquivos `.service` para o seu usuário corrente.
+1. Copie os arquivos para o diretório correto com `sudo cp google-drive.service onedrive.service /etc/systemd/system`.
+1. Recarregue o System-D e coloque os serviços para iniciar com `sudo systemctl daemon-reload && sudo systemctl enable google-drive.service && sudo systemctl onedrive.service`.
+1. Reinicie o Computador
+
+ 
 
 
 
