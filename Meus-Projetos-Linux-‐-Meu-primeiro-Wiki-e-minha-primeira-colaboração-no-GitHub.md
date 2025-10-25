@@ -1,6 +1,6 @@
 Resolvi deixar minha primeira colaboração aqui no GitHub!
 
-Esse repositório visa facilitar o meu dia a dia no uso do meu sistema Debian. Então aqui eu estarei documentando tudo que você precisa saber sobre ele.
+Esse repositório visa facilitar o meu dia a dia no uso do meu sistema Debian. Então aqui eu estarei documentando tudo que você precisa saber sobre ele. Meu foco aqui nesse texto, são em informações que não são encontradas tão 
 
 # **[Pasta Debian](https://github.com/jfernando1984/linux-meus-projetos/tree/main/Debian)**
 
@@ -56,7 +56,10 @@ Se tem algo que eu sinto falta no Linux, é de gerenciar Drives de Nuvem no expl
 # [Pasta Scripts](https://github.com/jfernando1984/linux-meus-projetos/tree/main/scripts)
 
 Para o pleno funcionamento dessa pasta, é necessário instalar o Flatpak, segue [instruções](https://flatpak.org/setup/Debian).
-Necessário efetuar o comando `chmod +x` para dar permissão de execução. O objetivo do script `atualizar-sistema.sh`, é pra quando fazer o login, que as atualizações sejam efetuadas. Basta incluir esse script na inicialização nas opções do seu ambiente gráfico. O objetivo do funcionar-virtualbox.sh é pra quando eu tiver com o kvm ativado, eu possa desativa-lo pra poder usar o Virtual Box. 
+Necessário efetuar o comando `chmod +x` para dar permissão de execução. Para executar, vc pode digitar por exemplo `./Jogos e plus.sh`.
+O objetivo do script `atualizar-sistema.sh`, é pra quando fazer o login, que as atualizações sejam efetuadas. Basta incluir esse script na inicialização nas opções do seu ambiente gráfico. O objetivo do funcionar-virtualbox.sh é pra quando eu tiver com o kvm ativado, eu possa desativa-lo pra poder usar o Virtual Box.  
+O objetivo do script `Jogos e plus.sh` é instalar jogos, mensageiros e apps de multimedia pois a gente não vive só de trabalho e estudo, e temos o direito de relaxar. Kkk
+
 
 
 <!-- 
