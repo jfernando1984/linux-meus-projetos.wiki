@@ -40,9 +40,9 @@ e copie o conteúdo de `meufirewall-ipv4.txt`. Dê os comandos `sudo systemctl d
 Repita o processo para o ip6tables. Após alguma edição do `rules.v4` ou do `rules.v6`, é necessário reiniciar o serviço para que as regras tenham efeito imediatamente, `sudo systemctl restart meufirewall-ipv4.service` para o iptables,  
 e `sudo systemctl restart meufirewall-ipv6.service` para o ip6tables. Reinicie o Computador.
 
-# Gerenciando Drives de Nuvem com **[RClone](https://github.com/jfernando1984/linux-meus-projetos/tree/main/rclone)**
+# **[Google Drive e OneDrive no Linux com RClone](https://github.com/jfernando1984/linux-meus-projetos/tree/main/rclone)**
 
-Se tem algo que eu sinto falta no Linux, é de gerenciar Drives de Nuvem no explorador de arquivos. "- Ahhh, mas tem o Gnome Online!". Sim, tem! Mas eu considero esse serviço pouco prático em relação ao que é oferecido no Windows. Então no meu dia a dia eu uso no meu sistema, o RClone. Segue as instruções:
+Se tem algo que eu sinto falta no Linux, é de gerenciar Drives de Nuvem no explorador de arquivos. "- Ahhh, mas tem o Gnome Online!". Sim, tem! Mas eu considero esse serviço pouco prático em relação ao que é oferecido no Windows. Sem falar que eu não gosto do Gnome. Então no meu dia a dia eu uso no meu sistema, o RClone. Segue as instruções:
 
 1. Baixe no [site oficial](https://rclone.org/downloads/) seguindo as instruções.
 1. Para configurar, siga as instruções contidas nos manuais. Edite os arquivos `.service` para o seu usuário corrente. Recomendo configurar o Google Drive no RClone como `gdrive`, e o OneDrive como `odrive`.  
