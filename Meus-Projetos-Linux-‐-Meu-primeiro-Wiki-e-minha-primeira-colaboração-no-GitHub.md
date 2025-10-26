@@ -27,7 +27,7 @@ Essa pasta nada mais é que a minha conjunta com o Gemini, onde resolvi uns prob
 1. Como desabilitar a virtualizacao KVM
 1. Resumo Solução Falha de Boot 
 1. Solução para Driver NVidia Linux com Secure Boot Ativado
-1. VirtualBox Linux com Secure Boot.pdf
+1. VirtualBox Linux com Secure Boot
 1. Winboat - Dependencias
 
 # Pastas **[firewall](https://github.com/jfernando1984/linux-meus-projetos/tree/main/firewall)** e **[iptables](https://github.com/jfernando1984/linux-meus-projetos/tree/main/iptables)**
