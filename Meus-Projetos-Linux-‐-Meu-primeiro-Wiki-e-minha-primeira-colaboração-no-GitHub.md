@@ -1,6 +1,12 @@
+# Introdução
+
 Resolvi deixar minha primeira colaboração aqui no GitHub!
 
-Esse repositório visa facilitar o meu dia a dia no uso do meu sistema Debian. Então aqui eu estarei documentando tudo que você precisa saber sobre o conteúdo das pastas e arquivos desse repositório. 
+Esse repositório visa facilitar o meu dia a dia no uso do meu sistema Debian. Então aqui eu estarei documentando tudo que você precisa saber sobre o conteúdo das pastas e arquivos desse repositório.
+
+# Como acessar as pastas com os arquivos
+
+Em cada tema, ao clicar no título em azul, você consegue acessar as pastas. 
 
 # **[Pasta Debian](https://github.com/jfernando1984/linux-meus-projetos/tree/main/Debian)**
 
